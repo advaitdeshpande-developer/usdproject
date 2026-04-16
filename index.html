@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapCart | Premium E-commerce</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <span>Brand India on SnapCart! <a href="#">Explore Now</a></span>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-bag-shopping"></i>
+                SnapCart
+            </a>
+            
+            <div class="search-container">
+                <input type="text" placeholder="Search products & brands" class="search-input">
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+            </div>
+
+            <div class="nav-links">
+                <a href="cart.html" class="nav-item">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span>Cart</span>
+                    <span class="cart-badge">2</span>
+                </a>
+                <a href="#" class="nav-item user-menu-trigger">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Sign In</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Categories Nav -->
+    <div class="categories-nav">
+        <div class="container cat-container">
+            <button class="all-categories-btn">
+                <i class="fa-solid fa-bars"></i> All Categories
+            </button>
+            <ul class="cat-links">
+                <li><a href="#">Men's Fashion</a></li>
+                <li><a href="#">Women's Fashion</a></li>
+                <li><a href="#">Electronics</a></li>
+                <li><a href="#">Home & Kitchen</a></li>
+                <li><a href="#">Toys & Kids</a></li>
+                <li><a href="#">Beauty & Health</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <main class="container">
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>Next-Gen Wireless Headphones</h1>
+                <p>Experience immersive sound like never before. Grab yours with an exclusive 40% OFF this week.</p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary">Shop Now</button>
+                    <button class="btn btn-secondary">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <img id="hero-img" src="images/hero_banner.png" alt="Premium Headphones" placeholder="Loading...">
+            </div>
+        </section>
+
+        <!-- Product Grid -->
+        <section class="trending-section">
+            <h2>Trending Deals</h2>
+            <div class="product-grid" id="productGrid">
+                <!-- Product Cards injected by JS -->
+            </div>
+        </section>
+        
+        <!-- Feature Highlights -->
+        <section class="features-section">
+            <div class="feature-card">
+                <i class="fa-solid fa-truck-fast"></i>
+                <h3>Free Shipping</h3>
+                <p>On all orders above $50</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-rotate-left"></i>
+                <h3>Easy Returns</h3>
+                <p>15 days return policy</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-shield-halved"></i>
+                <h3>Secure Payments</h3>
+                <p>100% secure checkout</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-headset"></i>
+                <h3>24/7 Support</h3>
+                <p>Dedicated customer help</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    SnapCart
+                </a>
+                <p>Your one-stop destination for premium quality products at unbeatable prices. Shop the latest trends today.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">FAQs</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Policies</h4>
+                <ul>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get special offers and updates.</p>
+                <div class="newsletter-input">
+                    <input type="email" placeholder="Enter your email">
+                    <button><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 SnapCart Interactive. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

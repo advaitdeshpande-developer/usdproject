@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details | SnapCart</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .product-details-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            margin: 40px auto;
+        }
+        .product-image-large {
+            background-color: var(--surface);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            text-align: center;
+            border: 1px solid var(--border);
+            box-shadow: var(--shadow-sm);
+        }
+        .product-image-large img {
+            max-width: 100%;
+            height: 400px;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+        .product-image-large img:hover {
+            transform: scale(1.05);
+        }
+        .product-info h1 {
+            font-size: 2.5rem;
+            margin-bottom: 12px;
+            color: var(--text-main);
+        }
+        .product-meta {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+        .product-meta .rating {
+            color: #f5a623;
+        }
+        .product-desc {
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 32px;
+            font-size: 1.05rem;
+        }
+        .product-pricing {
+            margin-bottom: 32px;
+        }
+        .product-pricing .price {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+        .product-pricing .old {
+            font-size: 1.2rem;
+            text-decoration: line-through;
+            color: var(--text-muted);
+            margin-left: 12px;
+        }
+        .action-buttons {
+            display: flex;
+            gap: 16px;
+        }
+        .btn-large {
+            padding: 16px 32px;
+            font-size: 1.1rem;
+            flex: 1;
+        }
+        @media(max-width: 768px) {
+            .product-details-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-bag-shopping"></i> SnapCart
+            </a>
+            <div class="search-container">
+                <input type="text" placeholder="Search products & brands" class="search-input">
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+            </div>
+            <div class="nav-links">
+                <a href="cart.html" class="nav-item">
+                    <i class="fa-solid fa-cart-shopping"></i> <span>Cart</span>
+                    <span class="cart-badge">2</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container product-details-container">
+        <div class="product-image-large">
+            <img src="images/product_1.png" alt="Premium Headphones">
+        </div>
+        <div class="product-info">
+            <h1 class="product-title">Sony Ultra-Noise Cancelling Over-Ear Headphones</h1>
+            <div class="product-meta">
+                <span class="rating">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                </span>
+                <span class="reviews-count">2,450 Reviews</span>
+                <span class="brand-tag" style="background:#eee; padding:2px 8px; border-radius:4px; font-size:0.85rem; font-weight:600;">Sony</span>
+            </div>
+            <div class="product-pricing">
+                <span class="price">$299.99</span>
+                <span class="old">$399.99</span>
+            </div>
+            <p class="product-desc">
+                Immerse yourself in pure audio heaven with the industry-leading noise cancellation technology. Designed for comfort and lasting battery life, these premium headphones deliver exceptional high-resolution sound, whether you're commuting, working, or simply relaxing. 
+                <br><br>
+                Features 30-hour battery life, touch sensor controls, and quick attention mode.
+            </p>
+            <div class="action-buttons">
+                <button class="btn btn-primary btn-large"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+                <button class="btn btn-secondary btn-large"><i class="fa-solid fa-bolt"></i> Buy Now</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" style="margin-top:auto;">
+        <div class="footer-bottom">
+            <p>&copy; 2026 SnapCart Interactive. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

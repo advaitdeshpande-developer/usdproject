@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | SnapCart</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .cart-container {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 40px;
+            margin: 40px auto;
+        }
+        .cart-items h2 {
+            margin-bottom: 24px;
+            font-size: 1.8rem;
+        }
+        .cart-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: var(--surface);
+            padding: 16px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border);
+            margin-bottom: 16px;
+        }
+        .cart-item img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: var(--radius-sm);
+        }
+        .item-details {
+            flex: 1;
+        }
+        .item-title {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-bottom: 8px;
+        }
+        .item-price {
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 1.2rem;
+        }
+        .item-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+        .qty-control {
+            display: flex;
+            align-items: center;
+            border: 1px solid var(--border);
+            border-radius: var(--radius-sm);
+        }
+        .qty-btn {
+            background: none;
+            border: none;
+            padding: 8px 12px;
+            cursor: pointer;
+            font-size: 1.2rem;
+        }
+        .qty-val {
+            padding: 0 16px;
+            font-weight: 600;
+        }
+        .remove-btn {
+            color: var(--text-muted);
+            background: none;
+            border: none;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+        .remove-btn:hover { color: var(--primary); }
+        
+        .order-summary {
+            background: var(--surface);
+            padding: 24px;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border);
+            height: fit-content;
+        }
+        .order-summary h3 {
+            font-size: 1.4rem;
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border);
+        }
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 16px;
+            font-size: 1.05rem;
+        }
+        .summary-total {
+            font-weight: 700;
+            font-size: 1.4rem;
+            margin-top: 24px;
+            padding-top: 16px;
+            border-top: 1px solid var(--border);
+        }
+        .checkout-btn {
+            width: 100%;
+            margin-top: 24px;
+            padding: 16px;
+            font-size: 1.1rem;
+        }
+        @media(max-width: 768px) {
+            .cart-container { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-bag-shopping"></i> SnapCart
+            </a>
+            <div class="search-container">
+                <input type="text" placeholder="Search products & brands" class="search-input">
+                <button class="search-btn"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
+            </div>
+            <div class="nav-links">
+                <a href="cart.html" class="nav-item">
+                    <i class="fa-solid fa-cart-shopping"></i> <span>Cart</span>
+                    <span class="cart-badge">2</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container cart-container">
+        <div class="cart-items">
+            <h2>Your Shopping Cart</h2>
+            
+            <div class="cart-item">
+                <img src="images/product_1.png" alt="Headphones">
+                <div class="item-details">
+                    <div class="item-title">Sony Ultra-Noise Cancelling Over-Ear Headphones</div>
+                    <div class="item-price">$299.99</div>
+                </div>
+                <div class="item-actions">
+                    <div class="qty-control">
+                        <button class="qty-btn">-</button>
+                        <span class="qty-val">1</span>
+                        <button class="qty-btn">+</button>
+                    </div>
+                    <button class="remove-btn"><i class="fa-solid fa-trash"></i></button>
+                </div>
+            </div>
+
+            <div class="cart-item">
+                <img src="images/product_2.png" alt="Smart Watch">
+                <div class="item-details">
+                    <div class="item-title">Apple Watch Series 9 GPS</div>
+                    <div class="item-price">$429.00</div>
+                </div>
+                <div class="item-actions">
+                    <div class="qty-control">
+                        <button class="qty-btn">-</button>
+                        <span class="qty-val">1</span>
+                        <button class="qty-btn">+</button>
+                    </div>
+                    <button class="remove-btn"><i class="fa-solid fa-trash"></i></button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="order-summary">
+            <h3>Order Summary</h3>
+            <div class="summary-row">
+                <span>Subtotal (2 items)</span>
+                <span>$728.99</span>
+            </div>
+            <div class="summary-row">
+                <span>Shipping</span>
+                <span class="success-text" style="color: #4caf50;">Free</span>
+            </div>
+            <div class="summary-row">
+                <span>Estimated Tax</span>
+                <span>$58.32</span>
+            </div>
+            <div class="summary-row summary-total">
+                <span>Total</span>
+                <span>$787.31</span>
+            </div>
+            <button class="btn btn-primary checkout-btn">Proceed to Checkout</button>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" style="margin-top:auto;">
+        <div class="footer-bottom">
+            <p>&copy; 2026 SnapCart Interactive. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
